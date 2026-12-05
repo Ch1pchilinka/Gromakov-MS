@@ -1,0 +1,6 @@
+{
+  "upstream_url": "https://github.com/lange-am/all_feature_importance",
+  "upstream_sha": "9527bd6a87d5bfaf279e9e2e9c1736a6f786295c",
+  "algorithm_modified": false,
+  "setup_only_build_compatibility": true
+}

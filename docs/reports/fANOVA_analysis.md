@@ -84,30 +84,30 @@ $$
 9. **Disjoint Pairs:** $y = x_1x_3 + 0.5x_2x_4 + 1.5x_5$
 10. **Mixed:** $y = x_1x_2 + 0.4x_3x_4 + 1.7x_5 + 0.5(x_6^2-1) + 0.7\sin(x_7) + 0.2x_8x_9$
 
-![alt text](images/image-125.png)
-![alt text](images/image-126.png)
-![alt text](images/image-127.png)
-![alt text](images/image-128.png)
-![alt text](images/image-129.png)
-![alt text](images/image-130.png)
-![alt text](images/image-131.png)
-![alt text](images/image-132.png)
-![alt text](images/image-133.png)
-![alt text](images/image-134.png)
-![alt text](images/image-135.png)
-![alt text](images/image-136.png)
-![alt text](images/image-137.png)
-![alt text](images/image-138.png)
-![alt text](images/image-139.png)
-![alt text](images/image-140.png)
-![alt text](images/image-141.png)
-![alt text](images/image-142.png)
-![alt text](images/image-143.png)
-![alt text](images/image-144.png)
-![alt text](images/image-145.png)
-![alt text](images/image-146.png)
-![alt text](images/image-147.png)
-![alt text](images/image-148.png)
+![alt text](images/fANOVA_analysis/image-125.png)
+![alt text](images/fANOVA_analysis/image-126.png)
+![alt text](images/fANOVA_analysis/image-127.png)
+![alt text](images/fANOVA_analysis/image-128.png)
+![alt text](images/fANOVA_analysis/image-129.png)
+![alt text](images/fANOVA_analysis/image-130.png)
+![alt text](images/fANOVA_analysis/image-131.png)
+![alt text](images/fANOVA_analysis/image-132.png)
+![alt text](images/fANOVA_analysis/image-133.png)
+![alt text](images/fANOVA_analysis/image-134.png)
+![alt text](images/fANOVA_analysis/image-135.png)
+![alt text](images/fANOVA_analysis/image-136.png)
+![alt text](images/fANOVA_analysis/image-137.png)
+![alt text](images/fANOVA_analysis/image-138.png)
+![alt text](images/fANOVA_analysis/image-139.png)
+![alt text](images/fANOVA_analysis/image-140.png)
+![alt text](images/fANOVA_analysis/image-141.png)
+![alt text](images/fANOVA_analysis/image-142.png)
+![alt text](images/fANOVA_analysis/image-143.png)
+![alt text](images/fANOVA_analysis/image-144.png)
+![alt text](images/fANOVA_analysis/image-145.png)
+![alt text](images/fANOVA_analysis/image-146.png)
+![alt text](images/fANOVA_analysis/image-147.png)
+![alt text](images/fANOVA_analysis/image-148.png)
 
 Видим, что при увеличении корреляции на всех графиках в Marginal показания модели расходятся с формулой. В большинстве случаев Conditional повторяет выход модели. Несовпадения в Conditional объясняются частично тем, что модель недоучивает нужные пары. Расхождения в Marginal объясним на примере:
 
@@ -188,12 +188,12 @@ $$
 
 **California Housing**
 
-![alt text](images/image-149.png)
-![alt text](images/image-150.png)
+![alt text](images/fANOVA_analysis/image-149.png)
+![alt text](images/fANOVA_analysis/image-150.png)
  
 **Airfoil**
 
-![alt text](images/image-151.png)
-![alt text](images/image-152.png)
+![alt text](images/fANOVA_analysis/image-151.png)
+![alt text](images/fANOVA_analysis/image-152.png)
 
 **Вывод:** топовые важности и взаимодействия совпадают с теми, которые обнаруживали другие методы.

@@ -14,7 +14,7 @@
 
 Во втором случае делим на $\sqrt{2}$, чтобы ковариационная матрица оставалась допустимой.
 
-![alt text](images/image-153.png)
+![alt text](images/covarience_interaction_exp/image-153.png)
 
 ## Модели
 
@@ -67,11 +67,11 @@ Gain C, TreeSHAP и обе fANOVA считаем на одном и том же 
 RF, RF RIT, TreeSHAP и Marginal fANOVA, CART Boosting в основном показывают $x_1, x_3$ как единственное взаимодействие при всех случаях корреляции, Conditional fANOVA реагирует на корреляцию, указывая взаимодействия при росте соответствующих пар. NID раздает всем парам примерно одинаковое количество баллов. RIT Boosting не выявил взаимодействий вообще.
 
 *Растут все связи*
-![alt text](images/image-154.png)
+![alt text](images/covarience_interaction_exp/image-154.png)
 *Растут только связи $x_1–x_2 и x_1–x_3$*
-![alt text](images/image-155.png)
+![alt text](images/covarience_interaction_exp/image-155.png)
 *Растет только связь $x_1–x_2$*
-![alt text](images/image-156.png)
+![alt text](images/covarience_interaction_exp/image-156.png)
 
 
 
@@ -81,11 +81,11 @@ RF, RF RIT, TreeSHAP и Marginal fANOVA, CART Boosting в основном по�
 Все методы, кроме Conditional fANOVA находят единственное взаимодействие $x_1, x_2$, при увеличении корреляции у RIT RF, Marginal fANOVA и NID падает сила взаимодействия (до нуля даже) при росте всех связей или только $x_1, x_2$, но при росте $x_1–x_2 и x_1–x_3$ остается (наверное потому что $x_1, x_2$ не полностью коррелируют в этом случае). RIT Boosting находит взаимодействие, пока признаки полностью не скоррелируются
 
 **Например при росте всех связей**
-![alt text](images/image-157.png)
-![alt text](images/image-159.png)
-![alt text](images/image-160.png)
-![alt text](images/image-158.png)
-![alt text](images/image-172.png)
+![alt text](images/covarience_interaction_exp/image-157.png)
+![alt text](images/covarience_interaction_exp/image-159.png)
+![alt text](images/covarience_interaction_exp/image-160.png)
+![alt text](images/covarience_interaction_exp/image-158.png)
+![alt text](images/covarience_interaction_exp/image-172.png)
 
 
 ### **Square Sum: $(x_1+x_2)^2$**
@@ -101,9 +101,9 @@ RF, RF RIT, TreeSHAP и Marginal fANOVA, CART Boosting в основном по�
 Здесь интересно, что при полной корреляции $x_1, x_2$ теперь у TreeSHAP, Marginal fANOVA и NID пропадает полностью взаимодейсвие.
 
 **При росте всех связей**
-![alt text](images/image-162.png)
-![alt text](images/image-161.png)
-![alt text](images/image-163.png)
+![alt text](images/covarience_interaction_exp/image-162.png)
+![alt text](images/covarience_interaction_exp/image-161.png)
+![alt text](images/covarience_interaction_exp/image-163.png)
 
 ### **Threshold Triple: $\mathbf{1}[x_1>0,\ x_2>0,\ x_3>0]$**
 
@@ -113,20 +113,20 @@ RF, RF RIT, TreeSHAP и Marginal fANOVA, CART Boosting в основном по�
 Здесь проявляется недостаток RF\RIT RF + Gain C. Эти методы не смогли найти не сильную пару не слабую, в то время как остальным методам удалось найти хотя бы сильную пару. Здесь нужно заметить, что RIT Boosting хорошо справился с этой задачей, учитывая, что с ростом корреляции между сильной парой он ослабляет их взаимодействие. Чтобы докопаться до истины в вопросе о том, почему RF\RIT RF не работает на такой функции с сильным эффектом, я провел 2 других эксперимента. Первый отвечает на вопрос: Может быть это произошло из-за недообучения или из-за неправильного подбора гиперпараметров, что повлияло на структуру деревьев и мы не смогли найти взаимодействия. Второй отвечает на ворос: Может быть статистика, использованная для RF не улавливает взаимодействие, которое сидит внутри в деревьях? Описание этих экспериментов ниже.
 
 **При росте всех связей**
-![alt text](images/image-164.png)
-![alt text](images/image-165.png)
-![alt text](images/image-166.png)
-![alt text](images/image-167.png)
-![alt text](images/image-168.png)
-![alt text](images/image-169.png)
-![alt text](images/image-170.png)
+![alt text](images/covarience_interaction_exp/image-164.png)
+![alt text](images/covarience_interaction_exp/image-165.png)
+![alt text](images/covarience_interaction_exp/image-166.png)
+![alt text](images/covarience_interaction_exp/image-167.png)
+![alt text](images/covarience_interaction_exp/image-168.png)
+![alt text](images/covarience_interaction_exp/image-169.png)
+![alt text](images/covarience_interaction_exp/image-170.png)
 
-![alt text](images/image-173.png)
+![alt text](images/covarience_interaction_exp/image-173.png)
 
 
-![alt text](images/image-174.png)
-![alt text](images/image-175.png)
-![alt text](images/image-176.png)
+![alt text](images/covarience_interaction_exp/image-174.png)
+![alt text](images/covarience_interaction_exp/image-175.png)
+![alt text](images/covarience_interaction_exp/image-176.png)
 
 ### **Mixed: две пары и главные эффекты**
 
@@ -135,17 +135,17 @@ RF, RF RIT, TreeSHAP и Marginal fANOVA, CART Boosting в основном по�
 ## *Первый эксперимент
 
 Итак, нам надо понять, не повлияло ли качество обучения на оценку взаимодействий RF/RIT RF. Будем смотреть на функции disjoint pairs. Возьмем матрицу корреляции 1, где растут все 3 связи. Возьмем 3 значения lambda (0, 0.5, 0.99). Для каждого из них подберем гиперпараметры для модели RIT RF и RIT Boosting. Сначала выбираем $alpha$, затем подбираем по CV остальные гиперпараметры, а затем сравниваем качество с обычным RF и выбираем $\alpha$. После всех обучений получаем ту же картину, что и в основном эксперименте, а коэффициенты пар восстанавливаются так:
-![alt text](images/image-177.png)
-![alt text](images/image-178.png)
-![alt text](images/image-179.png)
+![alt text](images/covarience_interaction_exp/image-177.png)
+![alt text](images/covarience_interaction_exp/image-178.png)
+![alt text](images/covarience_interaction_exp/image-179.png)
 
 
 Почему же так получается? Скорее всего дело в том, что главный эффект $x_5$ является корнем почти у всех деревьев леса, что засоряет статистику:
-![alt text](images/image-181.png)
+![alt text](images/covarience_interaction_exp/image-181.png)
 
 
 У бустинга же такой проблемы нет, потому что он обучается на остатках и избавляется от главного эффекта довольно быстро:
-![alt text](images/image-180.png)
+![alt text](images/covarience_interaction_exp/image-180.png)
 
 
 Таким образом, для измерения взаимодействий с гравным эффектом намного эффективнее использовать всё-таки бустинг, а не RF, но надо ещё проверить другие статистики.
@@ -153,7 +153,7 @@ RF, RF RIT, TreeSHAP и Marginal fANOVA, CART Boosting в основном по�
 ## *Второй эксперимент
 
 Так, а что если мы просто используем неправильную статистику для оценки взаимодействий у RF? Проведем такую проверку, будем проверять 12 различных статистик, как это делали для бустинга, на одном и том же лесе с подобранными гиперпараметрами из 1ого эксперимента и на той же функции. Сравним, что получится: 
-![alt text](images/image-171.png)
+![alt text](images/covarience_interaction_exp/image-171.png)
 
 Как видим, всё очень плохо, и взаимодействия правильно не предсказываются.
 
